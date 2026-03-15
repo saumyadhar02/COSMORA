@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSMORA - Explore the Cosmos</title>
+    <meta name="description" content="COSMORA is an immersive educational platform that teaches cosmology, quantum physics, and mind-bending cosmic puzzles.">
+    <meta name="keywords" content="cosmology, physics, universe, black holes, dark matter, education, science, multiverse, paradox">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="COSMORA — Explore the Cosmos">
+    <meta property="og:description" content="Dive into cosmology topics, rate them, and share thoughts via comments. Discover Big Bang, Black Holes, Dark Matter, and paradoxes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://YOUR_PUBLIC_URL_HERE/">
+    <meta property="og:image" content="https://YOUR_PUBLIC_URL_HERE/assets/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://YOUR_PUBLIC_URL_HERE/">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Ccircle cx='64' cy='64' r='60' fill='%23009cff'/%3E%3Cpath d='M40 48c16-16 48-16 64 0s16 48 0 64-48 16-64 0-16-48 0-64z' fill='%23fff' opacity='0.25'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    <div class="clouds"></div>
+
+    <div id="landing" class="landing" role="dialog" aria-label="COSMORA">
+        <div class="landing-content">
+            <h1>COSMORA</h1>
+            <p class="tagline">Explore the Cosmos of Curiosity</p>
+            <button id="enter-btn" class="enter-btn">Enter</button>
+        </div>
+        <div class="shooting-stars" aria-hidden="true"></div>
+    </div>
+
+    <header class="header">
+        <div class="logo">
+            <h1>COSMORA</h1>
+            <p>Explore the Unknown</p>
+        </div>
+        <div class="user-info">
+            <span id="points-display" role="status" aria-live="polite">Points: 0</span>
+            <button id="login-btn" class="login-btn" aria-haspopup="dialog" aria-controls="login-modal">Login</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <h2>Embark on a Cosmic Journey</h2>
+            <p>Discover the wonders of cosmology and theoretical physics</p>
+            <div class="search-container">
+                <label for="search-input" class="sr-only">Search topics</label>
+                <input type="text" id="search-input" placeholder="Search topics, theories, or concepts..." aria-label="Search topics" />
+                <button id="search-btn" class="search-btn" aria-label="Search">Search</button>
+            </div>
+        </section>
+
+        <section class="topics-section">
+            <div class="topics-group theoretical" aria-label="Theoretical topics">
+                <div class="group-header">
+                    <div>
+                        <h3>Theoretical Topics</h3>
+                        <p>Foundational ideas that shape our understanding of the cosmos.</p>
+                    </div>
+                    <div class="group-graphic" aria-hidden="true"></div>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card" data-topic="big-bang">
+                        <div class="topic-icon">🌌</div>
+                        <h4>Big Bang Theory</h4>
+                        <p>The origin of our universe</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="black-holes">
+                        <div class="topic-icon">🕳️</div>
+                        <h4>Black Holes</h4>
+                        <p>Mysterious cosmic phenomena</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="dark-matter">
+                        <div class="topic-icon">🌑</div>
+                        <h4>Dark Matter</h4>
+                        <p>The invisible matter of the universe</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="dark-energy">
+                        <div class="topic-icon">✨</div>
+                        <h4>Dark Energy</h4>
+                        <p>The mysterious force driving the universe's expansion</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="quantum-physics">
+                        <div class="topic-icon">⚛️</div>
+                        <h4>Quantum Physics</h4>
+                        <p>The strange world of the very small</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="string-theory">
+                        <div class="topic-icon">🌀</div>
+                        <h4>String Theory</h4>
+                        <p>The theory of everything</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="multiverse">
+                        <div class="topic-icon">🌌</div>
+                        <h4>Multiverse Theory</h4>
+                        <p>Parallel universes and beyond</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="topics-group paradoxical" aria-label="Paradoxical topics">
+                <div class="group-header">
+                    <div>
+                        <h3>Paradoxical Topics</h3>
+                        <p>Mind-bending puzzles and cosmic riddles.</p>
+                    </div>
+                    <div class="group-graphic" aria-hidden="true"></div>
+                </div>
+                <div class="topics-grid">
+                    <div class="topic-card" data-topic="boltzmann-brain">
+                        <div class="topic-icon">🧠</div>
+                        <h4>Boltzmann Brain</h4>
+                        <p>A hypothetical self-aware entity arising from random fluctuations.</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                    <div class="topic-card" data-topic="fermi-paradox">
+                        <div class="topic-icon">🛰️</div>
+                        <h4>Fermi Paradox</h4>
+                        <p>Where is everyone? The tensions between expectation and observation.</p>
+                        <span class="points">+10 points</span>
+                        <button class="explore-btn">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="interactive-section" aria-label="Interactive games and trivia">
+            <div class="interactive-header">
+                <h3>Interactive Zone</h3>
+                <p>Play quick cosmic games and answer trivia to earn bonus points.</p>
+            </div>
+            <div class="interactive-grid">
+                <div class="interactive-card" role="button" tabindex="0" aria-label="Play trivia quiz" data-action="trivia">
+                    <div class="icon">❓</div>
+                    <h4>Cosmic Trivia</h4>
+                    <p>Answer quick quiz questions and boost your points.</p>
+                    <button class="interactive-btn" data-action="trivia">Play Trivia</button>
+                </div>
+                <div class="interactive-card" role="button" tabindex="0" aria-label="Play star catcher game" data-action="star-game">
+                    <div class="icon">🌠</div>
+                    <h4>Star Catcher</h4>
+                    <p>Catch falling stars to score points before time runs out.</p>
+                    <button class="interactive-btn" data-action="star-game">Play Game</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-display" id="content-display">
+            <div class="content-placeholder">
+                <h3>Select a topic to begin your cosmic exploration!</h3>
+                <p>Choose from the topics above or use the search bar to find specific concepts.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 COSMORA. Expanding minds, one theory at a time.</p>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" data-close="login">&times;</span>
+            <h3>Login to COSMORA</h3>
+            <form id="login-form">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="login-submit-btn">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="signup-link">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Trivia Modal -->
+    <div id="trivia-modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <span class="close" data-close="trivia">&times;</span>
+            <h3>Cosmic Trivia</h3>
+            <div class="trivia-content" id="trivia-content"></div>
+            <div class="trivia-footer">
+                <button class="explore-btn" id="next-trivia">Next Question</button>
+                <span class="trivia-score" id="trivia-score">Score: 0</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Star Catcher Modal -->
+    <div id="star-game-modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <span class="close" data-close="star">&times;</span>
+            <h3>Star Catcher</h3>
+            <div class="star-game-area" id="star-game-area" aria-label="Star catching game"></div>
+            <div class="star-game-controls">
+                <button class="explore-btn" id="start-star-game">Start</button>
+                <span class="star-game-score" id="star-game-score">Score: 0</span>
+                <span class="star-game-time" id="star-game-time">Time: 30s</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
